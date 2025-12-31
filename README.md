@@ -20,7 +20,7 @@ To support this goal, we propose a **hierarchical classification pipeline** in w
 
 ## Dataset Description
 
-The dataset consists of **curated classical piano recordings** collected to specifically support **performer-level classification**. 
+The dataset consists of **curated classical piano recordings** collected to specifically support **performer-level classification**. In order to train & test the dataset as a whole, they need to be individually downloaded and regrouped under a single folder. To run the algorithm, 'root_directory' will need to be changed to the file directory within the code.
 
 ## Folder Hierarchy 
 1. **Composers:** Beethoven, Chopin, Debussy, Lizst, Mozart (chosen for extensive repertoires)
