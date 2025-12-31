@@ -3,7 +3,7 @@
 
 This repository contains the code, dataset structure, and documentation for a machine-learning system that performs **hierarchical composer and performer identification** from classical piano recordings using audio-based features and a Convolutional Recurrent Neural Network (CRNN).
 
-The project focuses on capturing expressive performance characteristics such as articulation, phrasing, dynamics, and timing—rather than relying on conventional audio fingerprinting techniques.
+The project focuses on capturing expressive performance characteristics such as articulation, phrasing, dynamics, and timing instead of relying on conventional audio fingerprinting techniques.
 
 ---
 
